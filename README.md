@@ -8,23 +8,6 @@ Before running the notebooks, ensure that all dependencies are installed in the 
 env/bin/python3 -m pip install <library>
 ```
 
----
-
-## Repository Structure
-
-```
-├── assets/
-├── libs/
-├── Digital_Signal_Processing.ipynb
-├── Markov_Chains.ipynb
-├── merkleTree.ipynb
-├── PID_controller.ipynb
-├── Q_learning.ipynb
-└── README.md
-```
-
----
-
 ## Notebooks Overview
 
 ### 1. Merkle Trees
@@ -69,6 +52,11 @@ Includes example implementations and experiments with state transitions.
 A hands-on introduction to **reinforcement learning** using **Q-learning**, demonstrated with a **MACD trading strategy** example.
 Learn how an agent can optimize decisions over time based on **reward signals**.
 
+### 6. ADSR Envelope
+
+A look a implementing an envelope from first principles, and how to apply it in an embedded environment. 
+
+
 ---
 
 ### Additional Resources
@@ -83,37 +71,3 @@ Learn how an agent can optimize decisions over time based on **reward signals**.
 * Some notebooks rely on **external data files** in the `assets/` folder. Make sure the paths are correct.
 * Designed for Python 3.11+
 
-
-
-
-
-
-# Python Notebooks
-
-Interactive Notebook on topics that are useful in Computer Science applications.
-
-Ensure dependencies are installed in the same virtual environment.
-`env/bin/python3 -m pip install <library>`
-
-## Merkle Trees
-    
-    A playground for Merkle Trees, with ascii visualisation using a crc8 function for hashes.  
-    Merkel trees allows the grouping of hashes, and for a means of proof of membership.  
-
-## Digital Signal Processing DSP
-
-    IIR digital signal processing class, along with a simple steady state detection (SSD) function and a peak detection function. With a matplot function to animate the signal processing.
-
-## PID Controller
-
-    An implimentation of a PID controller, with graphical representations of the PID controller in opperation.
-
-    A PID controler utilises a feedback loop to correct an output signal to meet a target value.
-
-## Markov Chains
-
-    Predict the next state of a system based on learned experience and the current state.
-
-## Q - Learning
-
-A look at reinforcence learning, using the MACD trading stratagy as an example.
