@@ -59,6 +59,12 @@ A look a implementing an envelope from first principles, and how to apply it in 
 
 ---
 
+### 7. [Digital Reverb](Reverb.ipynb)
+
+A look at implimenting a reverb effect, suitable for an embedded environment. 
+
+---
+
 ### Additional Resources
 
 * `libs/` – Contains helper libraries, including indicator functions for trading strategies.
